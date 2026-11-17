@@ -1,0 +1,25 @@
+{
+  "name": "@runkora/omp-plugin",
+  "version": "0.1.0",
+  "description": "Kora inference gateway provider for Oh My Pi (omp)",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/runkora/runkora-plugin.git"
+  },
+  "omp": {
+    "description": "Kora inference gateway provider for Oh My Pi (omp)",
+    "extensions": ["./src/runkora-provider.ts"]
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@oh-my-pi/pi-coding-agent": "18.18.8",
+    "@types/bun": "1.4.4",
+    "typescript": "7.0.2"
+  }
+}
